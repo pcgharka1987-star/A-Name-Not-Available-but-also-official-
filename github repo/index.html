@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff8ed" />
+  <meta name="description" content="A little Thanksgiving appreciation page for Sadhya and Jheel." />
+  <title>A Little Thank You — Sadhya & Jheel</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+    :root { --ink:#342b3d; --plum:#8d4384; --pink:#f4dce9; --cream:#fff8ed; --gold:#f5c95c; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--cream); font-family:'DM Sans',sans-serif; }
+    .hero { min-height:88vh; display:grid; place-items:center; padding:72px 22px; text-align:center; position:relative; overflow:hidden;
+      background:radial-gradient(circle at 15% 20%, #f7e3ef 0 9%, transparent 10%), radial-gradient(circle at 85% 78%, #fce9b7 0 10%, transparent 11%), var(--cream); }
+    .spark { position:absolute; color:#d29ac2; font-size:28px; animation:float 4s ease-in-out infinite; }
+    .s1{top:18%;left:12%}.s2{top:27%;right:13%;animation-delay:1s}.s3{bottom:18%;left:20%;animation-delay:2s}
+    @keyframes float { 50%{transform:translateY(-13px) rotate(12deg)} }
+    .eyebrow { text-transform:uppercase; letter-spacing:.22em; font-size:.75rem; font-weight:700; color:var(--plum); }
+    h1,h2 { font-family:'Playfair Display',serif; }
+    h1 { font-size:clamp(3.1rem,9vw,6.5rem); line-height:.98; margin:18px 0; }
+    h1 span { color:var(--plum); }
+    .hero p { max-width:610px; margin:20px auto 30px; font-size:1.08rem; line-height:1.8; color:#675b69; }
+    .button { display:inline-block; border:0; border-radius:999px; background:var(--plum); color:white; padding:14px 24px; font:700  .95rem 'DM Sans',sans-serif; text-decoration:none; cursor:pointer; box-shadow:0 8px 22px #8d438433; transition:.2s; }
+    .button:hover { transform:translateY(-3px); box-shadow:0 12px 25px #8d438455; }
+    main { width:min(1040px, calc(100% - 36px)); margin:auto; }
+    section { padding:76px 0; }
+    .section-head { text-align:center; margin-bottom:34px; }
+    h2 { font-size:clamp(2.1rem,5vw,3.3rem); margin:10px 0; }
+    .section-head p { color:#756977; line-height:1.7; }
+    .note { background:white; border:1px solid #f0e4e9; border-radius:28px; padding:clamp(25px,5vw,52px); box-shadow:0 18px 55px #51324b0d; }
+    .note p { font-size:1.04rem; line-height:1.95; color:#5e5361; margin:0 0 16px; }
+    .note p:last-child { margin-bottom:0; }
+    .names { color:var(--plum); font-weight:700; }
+    .gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; align-items:start; }
+    figure { margin:0; background:white; padding:12px; border-radius:22px; box-shadow:0 12px 35px #51324b12; }
+    figure img { display:block; width:100%; height:auto; border-radius:14px; }
+    figcaption { padding:14px 8px 8px; text-align:center; font-weight:700; color:#655365; }
+    .wide { grid-column:1 / -1; max-width:720px; width:100%; justify-self:center; }
+    .final { text-align:center; background:#f6e5ef; border-radius:30px; padding:clamp(30px,6vw,60px); margin:20px 0 80px; }
+    .final p { max-width:650px; margin:12px auto 25px; line-height:1.8; color:#67596a; }
+    #surprise { display:none; max-width:650px; margin:22px auto 0; padding:20px; border-radius:18px; background:#fff; color:var(--plum); font-weight:600; line-height:1.8; }
+    #surprise.show { display:block; animation:pop .35s ease-out; }
+    @keyframes pop { from{opacity:0;transform:scale(.96)} to{opacity:1;transform:scale(1)} }
+    footer { text-align:center; padding:0 20px 35px; color:#938494; font-size:.85rem; }
+    @media(max-width:650px){ .gallery{grid-template-columns:1fr} .wide{grid-column:auto} .hero{min-height:82vh} }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <span class="spark s1">✦</span><span class="spark s2">♡</span><span class="spark s3">✧</span>
+    <div>
+      <div class="eyebrow">A little appreciation page</div>
+      <h1>Thank you,<br><span>Sadhya!</span></h1>
+      <p>Because some people make ordinary days brighter, conversations funnier, and memories worth keeping. This one's for you — and a little shout-out to Jheel too.</p>
+      <a class="button" href="#message">Open your little surprise ↓</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="message">
+      <div class="section-head">
+        <div class="eyebrow">A note from the boy behind this page</div>
+        <h2>Not a big speech. Just a big thank you.</h2>
+        <p>Some things deserve to be said, even if they come with a little teasing.</p>
+      </div>
+      <article class="note">
+        <p>Dear <span class="names">Sadhya</span>,</p>
+        <p>Thank you for being the kind of friend who makes life a little more colourful. Whether it's random conversations, silly moments, laughs over absolutely nothing, or simply being there, you make the little things feel special.</p>
+        <p>And <span class="names">Jheel</span>, you deserve a mention too — thanks for being part of the memories, madness, and good times.</p>
+        <p>This page is a small reminder to appreciate the people who make a difference without even trying. So here's to friendship, inside jokes, unforgettable moments, and many more memories ahead.</p>
+        <p>With appreciation (and just a tiny bit of drama),<br><strong>The boy who was told to make this website :)</strong></p>
+      </article>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <div class="eyebrow">The friendship gallery</div>
+        <h2>Because words need pictures too</h2>
+        <p>A few reminders of what this page is all about.</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="assets/best-friend.png" alt="You are my best friend friendship graphic" />
+          <figcaption>Best-friend energy. Always. 💜</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/shortie.png" alt="Shortie appreciation graphic" />
+          <figcaption>And yes, the shortie appreciation is compulsory. 😂</figcaption>
+        </figure>
+        <figure class="wide">
+          <img src="assets/presentation-done.webp" alt="The presentation is done, thanks for your attention meme" />
+          <figcaption>And that concludes this very important presentation. Thank you for your attention! 🎤</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="eyebrow">One last thing</div>
+      <h2>Friendship: officially appreciated.</h2>
+      <p>Sadhya, keep being your wonderful self. Jheel, keep being part of the chaos. This little website may be simple, but the appreciation behind it is genuine.</p>
+      <button class="button" type="button" onclick="document.getElementById('surprise').classList.toggle('show')">Click for one final message 💌</button>
+      <div id="surprise">If you ever forget how much your friendship is appreciated, come back to this page. You matter, you're valued, and you're definitely not getting rid of this boy's dramatic thank-you speech. 💜</div>
+    </section>
+  </main>
+  <footer>Made with appreciation, a little humour, and three carefully selected memes. © <span id="year"></span></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
